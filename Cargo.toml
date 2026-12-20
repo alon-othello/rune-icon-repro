@@ -1,0 +1,11 @@
+[package]
+name = "rune-icon-repro"
+version = "0.0.1"
+edition = "2024"
+publish = false
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "ce34ef8916ee38cd11c694167008bda2d7a45b27" }
+rune-kit = { git = "https://github.com/anomalyco/rune", rev = "ce34ef8916ee38cd11c694167008bda2d7a45b27" }
+
+[workspace]
